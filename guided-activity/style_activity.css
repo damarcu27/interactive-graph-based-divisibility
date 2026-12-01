@@ -317,102 +317,108 @@ button:disabled {
 
 #grafo {
     display: block;
-    width: 700px;
-    height: 700px;
-    max-width: 100%;
-    flex-shrink: 0;
+    width: 100%;
+    height: auto;
+    max-width: 700px;
+    aspect-ratio: 1 / 1;
+    background: white;
+    flex-shrink: 1;
 }
 
 /* =====================================================
-TABLET
-===================================================== */
+   TABLET
+   ===================================================== */
 
 @media (max-width: 1000px) {
 
-#principal {
-grid-template-columns: 300px minmax(0, 1fr);
-gap: 15px;
-}
+    #principal {
+        grid-template-columns: 300px minmax(0, 1fr);
+        gap: 15px;
+    }
 
-#controles {
-width: 300px;
-}
+    #controles {
+        width: 300px;
+    }
 
-#grafo {
-width: 600px;
-height: 600px;
-}
+    #grafo {
+        width: 100%;
+        height: auto;
+        max-width: 700px;
+    }
 
 }
 
 /* =====================================================
-MOBILE
-===================================================== */
+   MOBILE
+   ===================================================== */
 
 @media (max-width: 700px) {
 
-body {
-padding: 10px;
-}
+    body {
+        padding: 10px;
+    }
 
-h1 {
-font-size: 22px;
-padding: 18px 10px;
-white-space: normal;
-}
+    h1 {
+        font-size: 22px;
+        padding: 18px 10px;
+        white-space: normal;
+    }
 
-#principal {
-display: flex;
-flex-direction: column;
-gap: 15px;
-}
+    #principal {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
 
-#controles {
-width: 100%;
-}
+    #controles {
+        width: 100%;
+    }
 
-#zonaGrafo {
-width: 100%;
-}
+    #zonaGrafo {
+        width: 100%;
+        min-width: 0;
+    }
 
-#cabeceraGrafo {
-padding: 15px;
-}
+    #cabeceraGrafo {
+        padding: 15px;
+    }
 
-#cabeceraGrafo h2 {
-font-size: 19px;
-}
+    #cabeceraGrafo h2 {
+        font-size: 19px;
+    }
 
-#cabeceraGrafo p {
-font-size: 14px;
-}
+    #cabeceraGrafo p {
+        font-size: 14px;
+    }
 
-#cuadroGrafo {
-width: 100%;
-}
+    #cuadroGrafo {
+        width: 100%;
+        min-height: 0;
+    }
 
-#grafo {
-width: 100%;
-height: auto;
-max-width: 700px;
-}
+    #grafo {
+        width: 100%;
+        height: auto;
+        max-width: 700px;
+        flex-shrink: 1;
+    }
 
-.tarjeta {
-padding: 15px;
-}
+    .tarjeta {
+        padding: 15px;
+    }
 
-.moduloFila {
-grid-template-columns: 80px 1fr;
-}
+    .moduloFila {
+        grid-template-columns: 80px 1fr;
+    }
 
-.resultadoFila {
-grid-template-columns: 1fr;
-gap: 5px;
-}
+    .resultadoFila {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
 
-.botonesFinales {
-grid-template-columns: 1fr;
-}
+    .botonesFinales {
+        grid-template-columns: 1fr;
+    }
 
 }
 
