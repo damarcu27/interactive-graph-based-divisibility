@@ -299,7 +299,9 @@ button:disabled {
    ===================================================== */
 
 #cuadroGrafo {
+    position: relative;
     width: 100%;
+    min-width: 0;
     background: white;
     border: 1px solid #dbeafe;
     border-radius: 20px;
@@ -321,7 +323,6 @@ button:disabled {
     height: auto;
     max-width: 700px;
     aspect-ratio: 1 / 1;
-    background: white;
     flex-shrink: 1;
 }
 
